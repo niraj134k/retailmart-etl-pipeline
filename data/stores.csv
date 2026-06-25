@@ -1,0 +1,16 @@
+store_id,store_name,city,region
+S001,RetailMart Jaipur,Jaipur,North
+S002,RetailMart Delhi,Delhi,North
+S003,RetailMart Mumbai,Mumbai,West
+S004,RetailMart Pune,Pune,West
+S005,RetailMart Bangalore,Bangalore,South
+S006,RetailMart Chennai,Chennai,South
+S007,RetailMart Hyderabad,Hyderabad,South
+S008,RetailMart Kolkata,Kolkata,East
+S009,RetailMart Lucknow,Lucknow,North
+S010,RetailMart Ahmedabad,Ahmedabad,West
+S011,RetailMart Surat,Surat,West
+S012,RetailMart Kochi,Kochi,South
+S013,RetailMart Indore,Indore,Central
+S014,RetailMart Patna,Patna,East
+S015,RetailMart Chandigarh,Chandigarh,North

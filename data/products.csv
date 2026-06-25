@@ -1,0 +1,16 @@
+product_id,product_name,category,price
+P001,Laptop,Electronics,500
+P002,Keyboard,Electronics,500
+P003,Notebook,Stationery,150
+P004,Mouse,Electronics,400
+P005,Office Chair,Furniture,1200
+P006,Water Bottle,Lifestyle,250
+P007,Pen Set,Stationery,300
+P008,Smartphone,Electronics,500
+P009,Desk Lamp,Furniture,350
+P010,Headphones,Electronics,600
+P011,Backpack,Lifestyle,800
+P012,Whiteboard,Office Supplies,1500
+P013,Calculator,Electronics,700
+P014,Coffee Mug,Lifestyle,200
+P015,Printer,Electronics,4500
